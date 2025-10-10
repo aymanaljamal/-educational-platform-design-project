@@ -1,8 +1,8 @@
 # 🌟 Educational Platform Design Research Report
 
-![Platform Logo](WhatsApp Image 2025-10-10 at 17.43.40_a8d34967.jpg)
-![Children Learning](WhatsApp Image 2025-10-10 at 17.44.08_df9440d8.jpg)
-![Interactive Content](WhatsApp Image 2025-10-10 at 17.44.39_cb56c295.jpg)
+![Platform Logo](https://raw.githubusercontent.com/USERNAME/REPO/main/WhatsApp Image 2025-10-10 at 17.43.40_a8d34967.jpg)
+![Children Learning](https://raw.githubusercontent.com/USERNAME/REPO/main/WhatsApp Image 2025-10-10 at 17.44.08_df9440d8.jpg)
+![Interactive Content](https://raw.githubusercontent.com/USERNAME/REPO/main/WhatsApp Image 2025-10-10 at 17.44.39_cb56c295.jpg)
 
 ---
 
