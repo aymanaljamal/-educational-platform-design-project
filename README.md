@@ -1,5 +1,5 @@
 # 🌟 Educational Platform Design Research Report
-![Platform Logo](https://raw.githubusercontent.com/aymanaljamal/-educational-platform-design-project/main/WhatsApp%20Image%202025-10-10%20at%2017.43.40_a8d34967.jpg) ![Children Learning](https://raw.githubusercontent.com/aymanaljamal/-educational-platform-design-project/main/WhatsApp%20Image%202025-10-10%20at%2017.44.08_df9440d8.jpg) ![Interactive Content](https://raw.githubusercontent.com/aymanaljamal-educational-platform-design-project/main/WhatsApp%20Image%202025-10-10%20at%2017.44.39_cb56c295.jpg)
+![Platform Logo](https://raw.githubusercontent.com/aymanaljamal/-educational-platform-design-project/main/WhatsApp%20Image%202025-10-10%20at%2017.43.40_a8d34967.jpg) ![Children Learning](https://raw.githubusercontent.com/aymanaljamal/-educational-platform-design-project/main/WhatsApp%20Image%202025-10-10%20at%2017.44.08_df9440d8.jpg) ![Interactive Content](https://raw.githubusercontent.com/aymanaljamal/-educational-platform-design-project/main/WhatsApp%20Image%202025-10-10%20at%2017.44.39_cb56c295.jpg)
 
 
 ---
